@@ -1,0 +1,44 @@
+.modal-open{
+    position: absolute;
+    top: 20%;
+    left: 25%;
+    width: 50%;
+    height: 50%;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:black;
+    border-radius: 10px;
+    animation: fadeIn 1s ease-in-out;
+    border: 2px solid rgb(112, 111, 111);
+}
+.modal-close{
+    display: none;
+}
+
+.modal-open .close{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 20px;
+    cursor: pointer;
+
+    &:hover{
+        color: red;
+    }
+}
+
+.modal-open .content{
+    font-size: 20px;
+    text-align: center;
+}
+
+@keyframes fadeIn {
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
